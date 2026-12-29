@@ -1,5 +1,19 @@
 # Deploy BriefReady
 
+## GitHub Pages
+
+The repository is configured for the project-page URL:
+
+~~~text
+https://deepak-prajapati-git.github.io/BriefReady/
+~~~
+
+The included `.github/workflows/deploy-pages.yml` builds the app with Node.js 22.12 and deploys `dist` to GitHub Pages on every push to `main` or through **Actions → Deploy BriefReady to GitHub Pages → Run workflow**.
+
+In the repository settings, open **Pages → Build and deployment → Source** and select **GitHub Actions**. The workflow also configures Pages. After the first successful workflow run, open the Pages URL shown in the deployment job.
+
+The Vite base path is `/BriefReady/`. If the repository is renamed, change the `base` value in `vite.config.js` to `/<new-repository-name>/`. If GitHub Pages is configured with a custom domain at the domain root, change `base` to `/`.
+
 ## Vercel or Netlify
 
 Import the source project as a new site. Use the project root as the base directory.
@@ -15,7 +29,7 @@ The included `vercel.json` and `netlify.toml` provide build settings. No environ
 
 ## Prebuilt static hosting
 
-Upload the contents of `dist` to any static host. The separate static archive contains `index.html` and `assets/` at its root. Serve the site over HTTPS.
+Upload the contents of `dist` to any static host. The separate static archive contains `index.html` and `assets/` at its root. Serve the site over HTTPS. For a host that serves the app from a subdirectory, update the Vite `base` value before building.
 
 ## Verify
 

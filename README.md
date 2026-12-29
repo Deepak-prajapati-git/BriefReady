@@ -51,6 +51,8 @@ The Node test suite covers eight requests, including empty and short input, vagu
 
 ## Deployment
 
+For GitHub Pages, push `main` to the `Deepak-prajapati-git/BriefReady` repository, then set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. The included workflow builds and deploys the app to `https://deepak-prajapati-git.github.io/BriefReady/`. The Vite base path is `/BriefReady/`; change it in `vite.config.js` if the repository name or Pages URL changes.
+
 For Vercel or Netlify, import this directory as a project, use `npm run build` as the build command and `dist` as the output directory. No environment variables are required. Verify the deployed page and sample workflows in a private browser window.
 
 ## AI and contribution disclosure
