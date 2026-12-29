@@ -19,8 +19,8 @@ npm run build
 npm run preview
 ~~~
 
-## Architecture
 
+<<<<<<< HEAD
 - React and Vite provide the single-page interface. Plain CSS provides a responsive workspace shell, keyboard focus indicators and compact review panels.
 - `src/engine.js` contains deterministic extractors, a vague-term dictionary, completeness checks, and strict case-sensitive substring verification.
 - The review panel links extracted quotes to highlighted source text. The other tabs support editing, checklist management, and copying outputs.
@@ -58,3 +58,5 @@ For Vercel or Netlify, import this directory as a project, use `npm run build` a
 ## AI and contribution disclosure
 
 OpenAI Codex assisted with implementation, styling, tests, and documentation. No external LLM API was used in the application. No individual team member contributions were supplied for attribution.
+=======
+>>>>>>> 6387ee4189ba8255ba03bd8a95b7e0429dc8b6ff
